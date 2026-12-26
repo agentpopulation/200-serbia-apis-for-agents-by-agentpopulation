@@ -1,0 +1,36 @@
+{
+ "repo": "200-serbia-apis-for-agents-by-agentpopulation",
+ "title": "Serbia API endpoints",
+ "kind": "country",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 201,
+ "unique_urls": 201,
+ "services": 9,
+ "formats": {
+  "json": 116,
+  "xml": 85
+ },
+ "categories": {
+  "Science": 85,
+  "Navigation & Geo/Maps": 60,
+  "Government & Open Data": 53,
+  "Environment": 3
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows where `country` is `RS` (the country code of the host, or the region the ArcGIS Online organisation gives for itself)",
+ "files": [
+  {
+   "name": "data/Serbia_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 201
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
